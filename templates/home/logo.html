@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}TAMIZH THADAM{% endblock %}
+{% block body_attrs %}id="logobody"{% endblock %}
+{% block extra_head %}
+<style>
+    #logobody { background-color: #F7E7CE; }
+    .logo-box {
+        height: 100vh;
+        width: 100%;
+        background-image: url('{% static "image/home_logo.png" %}');
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+</style>
+{% endblock %}
+
+{% block nav %}{% endblock %}
+
+{% block content %}
+<a href="{% url 'home' %}"><div class="logo-box"></div></a>
+{% endblock %}

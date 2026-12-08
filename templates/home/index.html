@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home | TAMIZH THADAM{% endblock %}
+
+{% block content %}
+<!-- home box sections -->
+<div id="homediv">
+    <a href="{% url 'beaches' %}"><div class="home" style="background-image: url('{% static 'image/beache.jpg' %}'); background-size: cover;"></div></a>
+    <a href="{% url 'hills_waterfalls' %}"><div class="home" style="background-image: url('{% static 'image/hills_waterfall.jpg' %}'); background-size: cover;"></div></a>
+    <a href="{% url 'local_food' %}"><div class="home" style="background-image: url('{% static 'image/local_food.jpg' %}'); background-size: cover;"></div></a>
+    <a href="{% url 'shopping' %}"><div class="home" style="background-image: url('{% static 'image/shopping_place.jpg' %}'); background-size: cover;"></div></a>
+    <a href="{% url 'atm' %}"><div class="home" style="background-image: url('{% static 'image/atm.jpeg' %}'); background-size: cover;"></div></a>
+    <a href="#"><div class="home" style="background-image: url('{% static 'image/petrol_diesel.jpeg' %}'); background-size: cover;"></div></a>
+    <a href="#"><div class="home" style="background-image: url('{% static 'image/night_places.jpeg' %}'); background-size: cover;"></div></a>
+    <a href="#"><div class="home" style="background-image: url('{% static 'image/historic.jpeg' %}'); background-size: cover;"></div></a>
+    <a href="#"><div class="home" style="background-image: url('{% static 'image/trip_budget.jpeg' %}'); background-size: cover;"></div></a>
+    <a href="#"><div class="home" style="background-image: url('{% static 'image/parking.jpg' %}'); background-size: cover;"></div></a>
+    <a href="#"><div class="home" style="background-image: url('{% static 'image/restroom.jpg' %}'); background-size: cover;"></div></a>
+    <a href="#"><div class="home" style="background-image: url('{% static 'image/trip_budget.jpeg' %}'); background-size: cover;"></div></a>
+</div>
+
+<!-- footer -->
+<footer>
+    <h1 id="fh1">© 2026 TAMIZH THADAM. All Rights Reserved. <br><br>
+        An independent guide to exploring Tamil Nadu.
+    </h1>
+</footer>
+{% endblock %}

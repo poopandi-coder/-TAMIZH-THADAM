@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Local Food | TAMIZH THADAM{% endblock %}
+
+{% block content %}
+<div id="beachmain">
+    {% for d in districts %}
+    <!-- click a district to open / close its food list (see static/js/food.js) -->
+    <div class="beach1" onclick="showFood(this, '{{ d.name }}')">
+        <h1 class="bh1">{{ d.name }}</h1>
+    </div>
+    <div class="food-area"></div>
+    {% endfor %}
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // These two values are used inside food.js
+    const FOOD_IMAGE_BASE = "{% static 'image/' %}";
+    const FOOD_PLACEHOLDER = "{% static 'image/placeholder.png' %}";
+</script>
+<script src="{% static 'js/food.js' %}"></script>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block title %}ATM | TAMIZH THADAM{% endblock %}
+
+{% block content %}
+<div id="beachmain">
+    {% for d in districts %}
+    <div class="beach1"><h1 class="bh1">{{ d.name }}</h1></div>
+    {% endfor %}
+</div>
+{% endblock %}

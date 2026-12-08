@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{{ district.name }} | TAMIZH THADAM{% endblock %}
+
+{% block content %}
+<!-- NAME OF THE DISTRICT -->
+<h1 id="vpname">{{ district.name }}</h1>
+
+{% if district.places %}
+<!-- PLACE IMAGES BOX -->
+<div id="mainpbox">
+    {% for place in district.places %}
+    <div class="pbox" style="background-image: url('{{ place.image }}'), url('{% static 'image/placeholder.png' %}'); background-size: cover;">
+        <h1 class="boxh1">{{ place.name }}</h1>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<h1 style="text-align: center; font-weight: 400; margin-top: 60px;">
+    Tourist places for {{ district.name }} will be added soon.
+</h1>
+{% endif %}
+
+<h3 style="text-align: center; margin-top: 50px;">
+    <a href="{% url 'destination' %}" style="color: #0B3D2E;">&larr; Back to all districts</a>
+</h3>
+{% endblock %}

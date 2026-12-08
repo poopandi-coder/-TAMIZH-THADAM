@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Destinations | TAMIZH THADAM{% endblock %}
+
+{% block content %}
+<div id="placediv">
+    {% for d in districts %}
+    <!-- the second url() is a backup picture, used if the first picture cannot load -->
+    <a href="{% url 'district_detail' d.slug %}">
+        <div class="place" style="background-image: url('{{ d.image }}'), url('{% static 'image/placeholder.png' %}');">
+            <p>{{ d.name }}</p>
+        </div>
+    </a>
+    {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Way &amp; Travel | TAMIZH THADAM{% endblock %}
+
+{% block content %}
+<!-- top bar -->
+<footer id="way"></footer>
+
+<!-- search bar hold area -->
+<div>
+    <div id="mainwaydiv">
+        <div class="subwaydiv">
+            <h1>From:</h1><br><br><br>
+            <input type="text" name="from" class="fromto" id="from">
+            <h1>To:</h1>
+            <input type="text" name="to" class="fromto" id="to">
+        </div>
+    </div>
+</div>
+
+<!-- map and summary of the location -->
+<div id="mapw">
+    <div class="waymap"></div>
+    <div class="waymap"></div>
+</div>
+
+<!-- Bus, train, flight -->
+<h1>Travel Options <br>Choose the best way to reach your destination</h1>
+<div id="Travel">
+    <div class="BTF"><img src="{% static 'image/car.png' %}" alt="Car" class="travelimg"><h1 class="travelh1">By Road</h1></div>
+    <div class="BTF"><img src="{% static 'image/bus.png' %}" alt="Bus" class="travelimg"><h1 class="travelh1">By Bus</h1></div>
+    <div class="BTF"><img src="{% static 'image/train.png' %}" alt="Train" class="travelimg"><h1 class="travelh1">By Train</h1></div>
+    <div class="BTF"><img src="{% static 'image/airplane.png' %}" alt="Airplane" class="travelimg"><h1 class="travelh1">By Air</h1></div>
+</div>
+
+<!-- bus, train, flight compare -->
+<div id="comparemain">
+    <div class="comparesub"></div>
+    <div class="comparesub"></div>
+</div>
+{% endblock %}

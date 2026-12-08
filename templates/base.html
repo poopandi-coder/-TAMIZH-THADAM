@@ -1,0 +1,32 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}TAMIZH THADAM{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+    {% block extra_head %}{% endblock %}
+</head>
+<body {% block body_attrs %}{% endblock %}>
+
+    {% block nav %}
+    <!-- navigation bar (same on every page) -->
+    <nav>
+        <img id="logo" src="{% static 'image/green.png' %}" alt="Tamizh Thadam logo">
+        <ul>
+            <a href="{% url 'home' %}"><li>HOME</li></a>
+            <a href="{% url 'destination' %}"><li>DISTINATION</li></a>
+            <a href="{% url 'map' %}"><li>MAP</li></a>
+            <a href="{% url 'popular_places' %}"><li>POPULARPLACE</li></a>
+            <a href="{% url 'way_travel' %}"><li>WAY&amp;TRAVEL</li></a>
+            <a href="{% url 'help' %}"><li>HELP</li></a>
+        </ul>
+    </nav>
+    {% endblock %}
+
+    {% block content %}{% endblock %}
+
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

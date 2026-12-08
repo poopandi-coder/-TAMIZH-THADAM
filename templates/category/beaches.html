@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Beaches of Tamil Nadu | TAMIZH THADAM{% endblock %}
+
+{% block content %}
+<div id="beachmain">
+    {% for name, count in beach_districts %}
+    <div class="beach1">
+        <h1 class="bh1">{{ name }} ({{ count }})</h1>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
